@@ -1,0 +1,18 @@
+Lokale hub-afbeeldingen voor /hondvriendelijk (Unsplash License: https://unsplash.com/license).
+Bestanden onder /public/images/hond/ — in de site als /images/hond/<bestandsnaam>.
+
+hub-wandelroutes.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1548199973-03cce0bbc87b
+  Sfeer: honden, wandelen, buiten
+
+hub-restaurants.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1517248135467-4c7edcad34c4
+  Sfeer: restaurantterras, horeca
+
+hub-hotels.jpg
+  Afgeleid van: https://unsplash.com/photos/6pyM02snCCQ (images.unsplash.com/photo-1693498871374-9f56e50736eb)
+  Sfeer: houten vakantiehuis / cottage aan het water, hond op vlonder
+
+hub-pensions.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1587300003388-59208cc962cb
+  Sfeer: hond, vriendelijk portret

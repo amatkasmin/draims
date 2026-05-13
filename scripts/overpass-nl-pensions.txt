@@ -1,0 +1,7 @@
+[out:json][timeout:120];
+area["ISO3166-1"="NL"]->.nl;
+(
+  node(area.nl)[amenity=animal_boarding];
+  way(area.nl)[amenity=animal_boarding];
+);
+out center tags;

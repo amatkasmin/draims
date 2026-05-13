@@ -1,0 +1,52 @@
+Lokale provincie-sfeerbeelden (Unsplash License: https://unsplash.com/license)
+Alle bestanden staan in public/provinces/ en worden in de site via /provinces/<bestandsnaam> geladen.
+
+drenthe.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1723395439376-b9940d5c4b62
+  Sfeer: rust, bos / heide
+
+flevoland.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1466611653911-95081537e5b7
+  Sfeer: windmolens, wijd polderlandschap
+
+friesland.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1696665482299-fc162ff54ce0
+  Sfeer: water, meren, open lucht
+
+gelderland.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1604488277305-817b4add03dc
+  Sfeer: bos, Veluwe-achtige natuur
+
+groningen.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1629205819196-d1073d5c4f2d
+  Sfeer: wijd landschap, stad in de verte
+
+limburg.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1706122838634-7dbb584b630d
+  Sfeer: heuvels, groen
+
+noord-brabant.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1466978913421-dad2ebd01d17
+  Sfeer: terras, groen — bourgondisch met natuur
+
+noord-holland.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1534351590666-13e3e96b5017
+  Sfeer: Amsterdam, grachten — stedelijk water (IJburg-sfeer)
+
+overijssel.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1441974231531-c6227db76b6e
+  Sfeer: bos, licht door de bomen
+
+utrecht.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1572381193986-acd2d775d41e
+  Sfeer: bos / groen vlakbij stad
+
+zeeland.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1475924156734-496f6cac6ec1
+  Sfeer: zee, horizon, kust
+
+zuid-holland.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1619787110676-c0181304528d
+  Sfeer: haven, kust nabij stad
+
+Voor fotograaf en volledige licentietekst: open de Unsplash-pagina van het betreffende foto-id.

@@ -1,0 +1,5 @@
+Draims is verplaatst naar:
+
+C:\Users\shani\Projects\Draims
+
+Open die map in Cursor als workspace. Deze oude map kan je verwijderen zodra geen programma's hem meer gebruiken.

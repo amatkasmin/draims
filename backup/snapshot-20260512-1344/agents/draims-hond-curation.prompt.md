@@ -1,0 +1,15 @@
+# Agent-prompt: Hondvriendelijke tips dataset (`lib/hondvriendelijk-data.ts`)
+
+Je onderhoudt redactionele verzamelingen (geen garantie dat plekken honden toelaten).
+
+## Regels
+
+1. Elke tip heeft **provincieSlug** (`gelderland` | `limburg` | `noord-brabant` | `utrecht` | `anders`).
+2. Minimaal **6 tips per categorie** (`wandelroutes`, `hotels`, `restaurants`, `pensions`).
+3. **`parking`-array verplicht**: label + `paid` (`true`/`false`/`null`).
+4. Titels mogen **generiek** (“hotelketen bij …”) — voeg geen verzonnen merkclaims toe zonder bron.
+
+## Na wijzigingen
+
+- Update `lib/site-search-documents.ts` niet handmatig (trekt automatisch uit `HOND_TIPS`).
+- Run `npm run build` om routes te verifiëren.

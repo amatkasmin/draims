@@ -1,0 +1,26 @@
+Lokale sfeerbeelden voor de homepage (Unsplash License: https://unsplash.com/license).
+Bestanden onder /public/images/home/ — in de site als /images/home/<bestandsnaam>.
+
+budget-onder-25.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1640525330110-131573ab5b9d
+  Sfeer: budget, samen buiten
+
+budget-onder-75.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1676302144341-10563603f99a
+  Sfeer: wellness / ontspanning
+
+budget-onder-100.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1752301617011-ec02951d95f2
+  Sfeer: luxe / premium beleving
+
+hond-wandelroutes.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1548199973-03cce0bbc87b
+  Sfeer: honden, samen wandelen
+
+hond-restaurants.jpg
+  Afgeleid van: https://images.unsplash.com/photo-1517248135467-4c7edcad34c4
+  Sfeer: restaurant, terras, horeca
+
+hond-weekend.jpg
+  Afgeleid van: https://unsplash.com/photos/OsulN0d59Us (images.unsplash.com/photo-1762782778316-80b05d151915)
+  Sfeer: houten vakantiehuis, bos / natuur, herfst — weekend weg

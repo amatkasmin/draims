@@ -1,0 +1,19 @@
+---
+description: Draims mapstructuur en waar nieuwe code hoort
+alwaysApply: true
+---
+
+# Draims projectstructuur
+
+Volg de indeling in `docs/STRUCTURE.md`.
+
+- Routes en `page.tsx` alleen onder `app/`; globale styles in `app/globals.css`.
+- Herbruikbare UI in `components/`; geen route-specifieke pagina’s daar.
+- Data, types en domeinhelpers in `lib/`; geen JSX in `lib/`.
+- Statische assets onder `public/`; afbeeldingen met bron in `ATTRIBUTION.txt` waar van toepassing.
+- Data-generatie in `scripts/` met npm-script in `package.json`.
+- Redactieprompts in `agents/`; niet importeren in runtime.
+- Hub-layout voor brede pagina’s: `max-w-7xl mx-auto px-page` of `ContentArticle` met `layout="hub"`.
+- Geen nieuwe bestanden in `backup/`; dat zijn lokale snapshots.
+
+Bij twijfel: bestaand patroon in dezelfde thema-route of hub-pagina kopiëren (uitjes, hondvriendelijk, provincies).
